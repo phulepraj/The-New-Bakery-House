@@ -1,0 +1,526 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    list-style-type: none;
+}
+.nav
+{
+    display: flex;
+    padding: 15px;
+    background-color: black;
+    color: white;
+}
+.one
+{
+    width: 50%;
+}
+.two
+{
+    width: 50%;
+    text-align: end;
+    font-size: 30px;
+}
+.three
+{
+    display: none;
+}
+.five
+{
+    margin: 20px;
+    
+}
+    
+.five button
+    {
+        background-color: rgb(194, 28, 28);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+    }
+    .seven
+    {
+        background-image: url(../Images/Illustration/storyxxWMIfbWZbEmDebTUNhkYhKUupq.jpeg);
+        width: 250px;
+        height: 250px;
+        background-size: cover;
+        margin-top: 40px;
+    }
+    .nine
+    {
+        background-image: url(../Images/Illustration/storydYupiXFEkBQGRICgRIAaJdeIvoZ.jpeg);
+        width: 250px;
+        height: 250px;
+        background-size: cover;
+        margin-top: 40px;
+    }
+     .fifteen
+    {
+        background-image: url(../Images/Illustration/booktableitbUGKsxvXGTprVDpEjqHIc.jpeg);
+        width: 250px;
+        height: 250px;
+        background-size: cover;
+        margin-top: 40px;
+    }
+    .eight{
+        margin: 20px;
+    }
+    .eight button
+    {
+        background-color: rgb(194, 28, 28);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+    }
+     .fourteen{
+        margin: 20px;
+    }
+    .fourteen button
+    {
+        background-color: rgb(194, 28, 28);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+    }
+    .ten h2
+    {
+        margin-top: 40px;
+    }
+    .sixteen h2
+    {
+        margin-top: 40px;
+    }
+    .sixteen input
+    {
+        margin: 10px;
+        border: 1px solid grey;
+        padding: 10px 20px;
+    }
+    .sixteen select
+    {
+        padding: 10px 55px;
+        margin-left: 9px;
+        color: grey;
+    }
+    .sixteen button
+    {
+        margin-top: 20px;
+    }
+    .eleven
+    {
+        background-color: black;
+        color: white;
+        padding-left: 15px;
+        padding-top: 60px;
+    }
+    .eleven p
+    {
+        font-size: 12px;
+        line-height: 20px;
+        color: grey;
+    }
+    .eleven h5
+    {
+        margin-bottom: 15px;
+    }
+    .eleven input
+    {
+        margin: 20px;
+    }
+    .eleven address
+    {
+        margin: 20px;
+        padding-bottom: 20px;
+    }
+@media(min-width:768px)
+{
+    .seven
+    {
+        background-image: url(../Images/Illustration/storyxxWMIfbWZbEmDebTUNhkYhKUupq.jpeg);
+        width: 600px;
+        height: 600px;
+        background-size: cover;
+        margin-top: 40px;
+        margin-left: 40px;
+    }
+    .nine
+    {
+        background-image: url(../Images/Illustration/storydYupiXFEkBQGRICgRIAaJdeIvoZ.jpeg);
+        width: 600px;
+        height: 600px;
+        background-size: cover;
+        margin-top: 40px;
+        margin-left: 40px;
+    }
+     .fifteen
+    {
+        background-image: url(../Images/Illustration/booktableitbUGKsxvXGTprVDpEjqHIc.jpeg);
+        width: 600px;
+        height: 600px;
+        background-size: cover;
+        margin-top: 40px;
+        margin-left: 40px;
+    }
+    
+     .sixteen h2
+    {
+        margin-left: 60px;
+        font-size: 40px;
+    }
+    
+    .sixteen p
+    {
+        margin-left: 60px;
+        font-size: 20px;
+        color: gray;
+    }
+    
+     .sixteen input
+    {
+        margin-left: 60px;
+        border: 1px solid grey;
+        padding: 10px 160px;
+        text-align: left;
+    }
+    
+     .sixteen select
+    {
+        width: 500px;
+        margin-left: 60px;
+        color: grey;
+        border: grey 1px solid;
+        text-align: center;
+    }
+    
+    .sixteen button
+    {
+        margin-left: 160px;
+    }
+     .eleven
+    {
+        background-color: black;
+        color: white;
+        /* padding-left: 15px; */
+        padding-top: 60px;
+    }
+    .eleven p
+    {
+        font-size: 12px;
+        line-height: 20px;
+        color: grey;
+    }
+    .eleven h5
+    {
+        margin-bottom: 15px;
+    }
+   
+    .eleven address
+    {
+        /* margin: 20px; */
+        padding-bottom: 20px;
+    }
+    .twelve
+    {
+        width: 80%;
+        display: flex;
+        flex-wrap: wrap;
+        /* border: 2px solid green; */
+        margin-left: 20px;
+    }
+    .thirteen
+    {
+        width: 50%;
+        /* border: 2px red solid; */
+        margin-bottom: 20px;
+    }
+}
+@media(min-width:992px)
+{
+    .two
+    {
+        display: none;
+    }
+    .three
+    {
+        width: 50%;
+        display: block;
+        margin-top: 10px;
+    }
+    .three a
+    {
+        color: white;
+        text-decoration: none;
+    }
+    .four
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .five{
+        display: flex;
+    }
+    .six
+    {
+        width: 40%;
+        margin: 40px;
+    }
+    .six h2
+    {
+        font-size: 40px;
+    }
+    .six p
+    {
+        font-size: 20px;
+        line-height: 40px;
+        margin-bottom: 40px;
+    }
+    .seven{
+        width: 60%;
+        margin: 20px;
+    }
+    .nine{
+        width: 60%;
+        margin: 20px;
+    }
+    .fifteen{
+        width: 60%;
+        margin: 20px;
+    }
+     .eight{
+        display: flex;
+    }
+      .fourteen{
+        display: flex;
+    }
+    .ten
+    {
+        width: 40%;
+        margin: 40px;
+    }
+    .ten h2
+    {
+        font-size: 40px;
+        margin-top: 40px;
+    }
+    .ten p
+    {
+        font-size: 20px;
+        line-height: 40px;
+        margin-bottom: 40px;
+    }
+    .sixteen
+    {
+        width: 40%;
+        margin: 40px;
+    }
+    .sixteen h2
+    {
+        font-size: 40px;
+        margin-top: 40px;
+    }
+    .sixteen p
+    {
+        font-size: 20px;
+        line-height: 40px;
+        margin-bottom: 40px;
+    }
+    .sixteen input
+    {
+        width: 100%;
+    }
+    input::placeholder
+    {
+        text-align: left;
+    }
+    .sixteen select
+    {
+        width: 65%;
+    }
+     .eleven
+    {
+        background-color: black;
+        color: white;
+        padding-top: 60px;
+    }
+    .eleven p
+    {
+        font-size: 12px;
+        line-height: 20px;
+        color: grey;
+    }
+    .eleven h5
+    {
+        margin-bottom: 15px;
+    }
+   
+    .eleven address
+    {
+
+        padding-bottom: 20px;
+    }
+    .twelve
+    {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 20px;
+    }
+    .thirteen
+    {
+        width: 15%;
+        /* border: 2px red solid; */
+        margin-bottom: 20px;
+    }
+}
+
+.five button,
+.eight button,
+.fourteen button {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.five button:hover,
+.eight button:hover,
+.fourteen button:hover {
+    background-color: black;
+    color: white;
+}
+
+@media (max-width: 991px) {
+
+    .nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .one {
+        width: 80%;
+    }
+
+    .two {
+        width: 20%;
+        display: block;
+        text-align: right;
+        cursor: pointer;
+    }
+
+    .three {
+        display: none;
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .three.active {
+        display: block;
+    }
+
+    .three .four {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 0;
+        margin: 0;
+    }
+
+    .three a {
+        color: white;
+        text-decoration: none;
+    }
+}
+
+/* Mobile Responsive Improvements */
+@media (max-width: 767px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .five,
+    .eight,
+    .fourteen {
+        display: flex;
+        flex-direction: column;
+        margin: 15px;
+    }
+
+    .six,
+    .ten,
+    .sixteen {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .seven,
+    .nine,
+    .fifteen {
+        width: 100%;
+        height: 250px;
+        margin: 15px 0;
+        background-size: cover;
+        background-position: center;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .sixteen input,
+    .sixteen select {
+        width: 100%;
+        margin: 8px 0;
+        padding: 12px;
+    }
+
+    .sixteen button {
+        margin: 15px 0;
+    }
+
+    .twelve {
+        width: 100%;
+        margin: 0;
+    }
+
+    .thirteen {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .nav,
+    .five,
+    .eight,
+    .fourteen,
+    .eleven {
+        max-width: 100%;
+    }
+}
